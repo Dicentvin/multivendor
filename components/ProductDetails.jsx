@@ -31,8 +31,10 @@ const ProductDetails = ({ product }) => {
             <div className="flex max-sm:flex-col-reverse gap-3">
                 <div className="flex sm:flex-col gap-3">
                     {product.images.map((image, index) => (
-                        <div key={index} onClick={() => setMainImage(product.images[index])} className="bg-slate-100 flex items-center justify-center size-26 rounded-lg group cursor-pointer">
-                            <Image src={image} className="group-hover:scale-103 group-active:scale-95 transition" alt="" width={45} height={45} />
+                        <div key={index} onClick={() => setMainImage(product.images[index])}
+                         className="bg-slate-100 flex items-center justify-center size-26 rounded-lg group cursor-pointer">
+                            <Image src={image} className="group-hover:scale-103 group-active:scale-95 transition"
+                             alt="" width={45} height={45} />
                         </div>
                     ))}
                 </div>
@@ -44,7 +46,8 @@ const ProductDetails = ({ product }) => {
                 <h1 className="text-3xl font-semibold text-slate-800">{product.name}</h1>
                 <div className='flex items-center mt-2'>
                     {Array(5).fill('').map((_, index) => (
-                        <StarIcon key={index} size={14} className='text-transparent mt-0.5' fill={averageRating >= index + 1 ? "#00C950" : "#D1D5DB"} />
+                        <StarIcon key={index} size={14} className='text-transparent mt-0.5' 
+                        fill={averageRating >= index + 1 ? "#00C950" : "#D1D5DB"} />
                     ))}
                     <p className="text-sm ml-3 text-slate-500">{product.rating.length} Reviews</p>
                 </div>
